@@ -4,6 +4,8 @@
 
 ## General
 
+[The installer hangs up by installing VBA 7.1 (kb2783832)?](https://github.com/cryinkfly/SOLIDWORKS-Linux-Wine-Version-/issues/3)
+
 ***
 
 ## Customization
